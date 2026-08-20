@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-pdf-crack && unzip -P pdftrain1 -o evidence.zip && strings report.pdf
+cd /challenges/basics-pdf-crack && unzip -P pdftrain1 -o evidence.zip && strings report.pdf && cat flag.txt
 ```
 
 </details>

@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-steghide-starter && steghide extract -sf cover.wav -p stegpass1 -xf /tmp/steg-out.txt -f
+cd /challenges/basics-steghide-starter && steghide extract -sf cover.wav -p stegpass1 -xf /tmp/steg-out.txt -f && cat flag.txt
 ```
 
 </details>

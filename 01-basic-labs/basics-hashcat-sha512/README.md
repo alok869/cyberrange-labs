@@ -34,7 +34,7 @@ docker compose down -v
 
 ## Success criteria
 
-- Recover AutumnLab#1 and submit CR{***REDACTED***}.
+- Complete the exercise, then read flag.txt for your submission flag and verify with ./verify.sh.
 
 ## Tools
 
@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-hashcat-sha512 && hashcat --potfile-disable -m 1700 -a 0 target.sha512 words.txt
+cd /challenges/basics-hashcat-sha512 && hashcat --potfile-disable -m 1700 -a 0 target.sha512 words.txt && cat flag.txt
 ```
 
 </details>

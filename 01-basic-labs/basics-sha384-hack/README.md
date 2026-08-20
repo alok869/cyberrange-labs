@@ -34,7 +34,7 @@ docker compose down -v
 
 ## Success criteria
 
-- Recover sha384win! and submit CR{***REDACTED***}.
+- Complete the exercise, then read flag.txt for your submission flag and verify with ./verify.sh.
 
 ## Tools
 
@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-sha384-hack && hashcat --potfile-disable -m 10800 -a 0 target.sha384 words.txt
+cd /challenges/basics-sha384-hack && hashcat --potfile-disable -m 10800 -a 0 target.sha384 words.txt && cat flag.txt
 ```
 
 </details>

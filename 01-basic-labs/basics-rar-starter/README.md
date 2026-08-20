@@ -34,7 +34,7 @@ docker compose down -v
 
 ## Success criteria
 
-- Recover archive2026! and submit CR{***REDACTED***}.
+- Complete the exercise, then read flag.txt for your submission flag and verify with ./verify.sh.
 
 ## Tools
 
@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-rar-starter && hashcat --potfile-disable -m 13000 -a 0 secret.hash words.txt
+cd /challenges/basics-rar-starter && hashcat --potfile-disable -m 13000 -a 0 secret.hash words.txt && cat flag.txt
 ```
 
 </details>

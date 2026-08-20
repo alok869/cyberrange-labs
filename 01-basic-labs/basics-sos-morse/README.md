@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-sos-morse && python3 decode_morse.py signal.txt
+cd /challenges/basics-sos-morse && python3 decode_morse.py signal.txt && cat flag.txt
 ```
 
 </details>

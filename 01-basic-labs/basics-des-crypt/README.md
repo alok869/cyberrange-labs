@@ -34,7 +34,7 @@ docker compose down -v
 
 ## Success criteria
 
-- Recover legacy1 and submit CR{***REDACTED***}.
+- Complete the exercise, then read flag.txt for your submission flag and verify with ./verify.sh.
 
 ## Tools
 
@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-des-crypt && john --format=descrypt --wordlist=words.txt target.crypt && john --show --format=descrypt target.crypt
+cd /challenges/basics-des-crypt && john --format=descrypt --wordlist=words.txt target.crypt && john --show --format=descrypt target.crypt && cat flag.txt
 ```
 
 </details>
