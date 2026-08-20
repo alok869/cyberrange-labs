@@ -1,0 +1,30 @@
+# LM Hash Reveal
+# Track: basics | Difficulty: easy
+#
+# Lab artifacts live in challenge.tar.gz and are unpacked to
+# /challenges/basics-lm-reveal when the container starts, so every run begins from a
+# clean copy - just `docker compose restart` to reset.
+
+services:
+  # Your attack/analysis shell. All lab tooling lives here.
+  #   docker compose exec toolbox bash
+  toolbox:
+    image: cyberrange/toolbox:latest
+    build:
+      context: ../../toolbox
+    container_name: basics-lm-reveal-toolbox
+    hostname: toolbox
+    volumes:
+      - ./challenge.tar.gz:/opt/challenge-src/challenge.tar.gz:ro
+    environment:
+      CHALLENGE_DIR: /challenges/basics-lm-reveal
+    working_dir: /challenges/basics-lm-reveal
+    networks: [labnet]
+    # Keep the container alive so you can exec into it.
+    command: ["sleep", "infinity"]
+    stdin_open: true
+    tty: true
+
+networks:
+  labnet:
+    driver: bridge
