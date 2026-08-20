@@ -80,7 +80,7 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-tcpdump -nn -A -r /challenges/forensics-tcpdump-starter/http-auth.pcap | grep -i Authorization && cat flag.txt
+tcpdump -nn -A -r /challenges/forensics-tcpdump-starter/http-auth.pcap | grep -i Authorization
 ```
 
 </details>

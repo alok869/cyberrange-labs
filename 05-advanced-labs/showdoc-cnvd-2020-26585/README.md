@@ -48,6 +48,17 @@ docker compose down -v
 - The full exploit chain is documented with request/response examples.
 - The root cause (missing extension validation and lack of authentication) is identified and explained.
 
+## Completing the lab
+
+This is an **open-ended exploitation lab**. There is no specific flag to find -
+your goal is to demonstrate successful exploitation as described in the
+Success criteria above. Typical proof includes:
+
+- Output of `id` or `whoami` on the target
+- Contents of `/etc/passwd` or other sensitive files
+- A reverse shell or persistent RCE
+- Screenshots/captures of the exploitation chain
+
 ## Tools
 
 `curl`, `burpsuite`, `python3`

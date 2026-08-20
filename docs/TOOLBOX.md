@@ -19,7 +19,7 @@ docker build -t cyberrange/toolbox:latest ./toolbox
 - `nmap` - port and service scanning
 - `gobuster` - directory/file/DNS brute-forcing
 - `masscan` - fast port scanning
-- `netcat-traditional` - the Swiss-army knife
+- `netcat-openbsd` - the Swiss-army knife
 - `socat` - relay/proxy
 - `dnsutils` - dig, nslookup, host
 - `whois`
@@ -28,7 +28,6 @@ docker build -t cyberrange/toolbox:latest ./toolbox
 - `curl`
 - `wget`
 - `sqlmap` - automated SQL injection
-- `wpscan` - WordPress scanner
 - `nikto` - web server scanner
 - `dirb` - directory brute-forcing
 - `httpie`
@@ -36,6 +35,8 @@ docker build -t cyberrange/toolbox:latest ./toolbox
 ### Password cracking
 - `hashcat`
 - `john` (john-the-ripper)
+- `hydra` - online brute-forcing
+- `hashid` - hash type identification
 
 ### Forensics / stego
 - `exiftool` (libimage-exiftool-perl)
@@ -63,8 +64,9 @@ docker build -t cyberrange/toolbox:latest ./toolbox
 
 ### Misc
 - `jq`
-- `unzip`, `unrar`
+- `unzip`, `unrar`, `p7zip-full`
 - `git`
+- `xxd`, `file`, `tree`
 
 ## Entrypoint
 

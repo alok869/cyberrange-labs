@@ -19,6 +19,10 @@ ENV DEBIAN_FRONTEND=noninteractive \
     TERM=xterm-256color \
     PIP_BREAK_SYSTEM_PACKAGES=1
 
+# Enable non-free repo for unrar and other tools not in main.
+RUN sed -i 's/main$/main non-free non-free-firmware/' /etc/apt/sources.list \
+ || sed -i 's/main$/main non-free non-free-firmware/' /etc/apt/sources.list.d/*.list 2>/dev/null || true
+
 # wireshark-common asks whether dumpcap should be setuid. These labs analyse
 # supplied captures and never need live capture, so answer "no" up front to
 # keep the build non-interactive and the image unprivileged.
@@ -41,7 +45,7 @@ RUN echo "wireshark-common wireshark-common/install-setuid boolean false" \
         zip \
         unzip \
         p7zip-full \
-        unrar-free \
+        unrar \
         zstd \
         xxd \
         jq \
@@ -54,13 +58,20 @@ RUN echo "wireshark-common wireshark-common/install-setuid boolean false" \
         gobuster \
         openssl \
         openssh-client \
+        whois \
+        socat \
+        masscan \
+        # --- web / HTTP ---
+        sqlmap \
+        nikto \
+        dirb \
+        httpie \
         # --- password / hash cracking ---
         hashcat \
         john \
         hydra \
         hashid \
         ocl-icd-libopencl1 \
-        pocl-opencl-icd \
         # --- forensics / stego / carving ---
         binutils \
         binwalk \

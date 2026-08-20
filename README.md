@@ -26,6 +26,14 @@ toolbox once, then `docker compose up` any lab.
 - ~5 GB free disk for the toolbox image + lab images.
 - A POSIX shell (bash/zsh) for the helper scripts.
 
+> **Apple Silicon (M1/M2/M3) users:** Most vulnerable target images are
+> built for `linux/amd64`. Docker Desktop will emulate them automatically,
+> but if a lab fails to start, force the platform:
+> ```bash
+> export DOCKER_DEFAULT_PLATFORM=linux/amd64
+> docker compose up -d
+> ```
+
 ### 1. Build the toolbox (one time)
 
 Every lab reuses a single shared attacker/analysis image. Build it once:

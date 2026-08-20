@@ -34,7 +34,7 @@ docker compose down -v
 
 ## Success criteria
 
-- Complete the exercise, then read flag.txt for your submission flag and verify with ./verify.sh.
+- Crack the hash, recover the password, wrap it in CR{...}, and verify with ./verify.sh.
 
 ## Tools
 
@@ -75,12 +75,14 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 
 ```bash
 ./verify.sh 'CR{your_answer_here}'
+
+The cracked password, wrapped in `CR{...}`, is your flag.
 ```
 
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-lm-reveal && john --format=LM --wordlist=words.txt target.lm && john --show --format=LM target.lm && cat flag.txt
+cd /challenges/basics-lm-reveal && john --format=LM --wordlist=words.txt target.lm && john --show --format=LM target.lm
 ```
 
 </details>

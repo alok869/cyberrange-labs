@@ -34,7 +34,7 @@ docker compose down -v
 
 ## Success criteria
 
-- Complete the exercise, then read flag.txt for your submission flag and verify with ./verify.sh.
+- Crack the hash, recover the password, wrap it in CR{...}, and verify with ./verify.sh.
 
 ## Tools
 
@@ -75,12 +75,14 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 
 ```bash
 ./verify.sh 'CR{your_answer_here}'
+
+The cracked password, wrapped in `CR{...}`, is your flag.
 ```
 
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-sha512-starter && hashcat --potfile-disable -m 1700 -a 0 target.sha512 words.txt && cat flag.txt
+cd /challenges/basics-sha512-starter && hashcat --potfile-disable -m 1700 -a 0 target.sha512 words.txt
 ```
 
 </details>

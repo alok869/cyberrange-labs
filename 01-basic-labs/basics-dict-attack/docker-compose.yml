@@ -9,7 +9,7 @@ services:
   # Vulnerable/target service for this lab. Reachable from the toolbox
   # as "lab" (e.g. http://lab:PORT) and from your host on localhost.
   lab:
-    image: busybox:1.36
+    image: busybox:1.36.1
     container_name: basics-dict-attack-lab
     command:
       - sh

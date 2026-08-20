@@ -75,12 +75,14 @@ Flags are **not** stored in this repo in plaintext. Check your answer:
 
 ```bash
 ./verify.sh 'CR{your_answer_here}'
+
+The cracked password, wrapped in `CR{...}`, is your flag.
 ```
 
 <details><summary><b>Spoiler:</b> solution approach (click to reveal)</summary>
 
 ```
-cd /challenges/basics-steghide-starter && steghide extract -sf cover.wav -p stegpass1 -xf /tmp/steg-out.txt -f && cat flag.txt
+cd /challenges/basics-steghide-starter && steghide extract -sf cover.wav -p stegpass1 -xf /tmp/steg-out.txt -f
 ```
 
 </details>
